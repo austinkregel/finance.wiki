@@ -1,1 +1,1 @@
-Welcome to the finance wiki!
+The documentation is currently being revised, please bare with me as I iterate over revisions. 😄 
