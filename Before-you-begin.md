@@ -4,7 +4,7 @@ This document will provide you the additional context needed for fully setting u
 - [ ] You must have [docker compose](https://docs.docker.com/compose/) installed.
 - [ ] You must not have any other program running on ports 80, 3306, and 6379. (If you don't know what these are, it's most likely that you won't need to worry)
 - [ ] [Install git](https://git-scm.com/downloads).
-
+- [ ] A [Plaid.com developer account](https://dashboard.plaid.com/signup)
 
 ## Installing Docker
 
@@ -27,3 +27,13 @@ Click the name of your operating system on the [Git Website's download page](htt
 ![https://raw.githubusercontent.com/austinkregel/finance/main/git%20download%20page.PNG](https://raw.githubusercontent.com/austinkregel/finance/main/git%20download%20page.PNG)
 
 Run the program you just just downloaded and click through the prompt. Unless you know what you're doing, the default options will be perfectly fine 😄 
+
+## Getting started with Plaid
+#### What is it?
+Plaid is a service that allows apps to access your banking data. It does so by asking you for your login information for your bank, then it talks through various banking partnerships to authenticate, and then once authenticated, you can access your transactions and accounts.
+
+#### What do I need from it?
+What we're looking for are "API keys", these are identifying codes that this app uses to authenticate your app to your Plaid developer account. The ones we need are the "Development Environment" tokens. They can be found on the [Development page](https://dashboard.plaid.com/overview/development) on the Plaid site.
+![https://raw.githubusercontent.com/austinkregel/finance/main/plaid-tokens.png](https://raw.githubusercontent.com/austinkregel/finance/main/plaid-tokens.png)
+
+The highlighted fields are going to be used to fill in the respective environment variables in your `.env` file, covered in the docs.
