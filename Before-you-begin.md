@@ -29,6 +29,8 @@ Click the name of your operating system on the [Git Website's download page](htt
 Run the program you just just downloaded and click through the prompt. Unless you know what you're doing, the default options will be perfectly fine 😄 
 
 ## Getting started with Plaid
+#### How do I get a Plaid account?
+Go to [this page and sign up](https://dashboard.plaid.com/signup). ‼️ NOTE: Plaid may not give you immediate access to your development tokens. You may have to confirm your email address or follow several steps in order to access your development tokens.
 #### What is it?
 Plaid is a service that allows apps to access your banking data. It does so by asking you for your login information for your bank, then it talks through various banking partnerships to authenticate, and then once authenticated, you can access your transactions and accounts.
 
