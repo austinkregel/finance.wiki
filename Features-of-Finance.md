@@ -1,0 +1,20 @@
+ - Linking to your bank account through [Plaid](https://plaid.com)
+ - Linking multiple bank accounts
+ - Pulling in historical transaction data from your bank. 
+ - Custom alert channels.
+    - Slack
+    - Discord
+    - Email
+    - Webhooks
+    - SMS/Text Message (via Nexmo)
+    - In-site notification
+  - Dark Mode :tm:
+  - Viewing your transactions
+  - Grouping your transactions together, based on conditions you set
+  - Setting budgets for groupings
+  - Customizable metric dashboard for your groups (graph your spending habits for a group, or get the total you have spent on a group)
+  - Customizable alerts when:
+     - New transactions come in
+     - When transactions are updated (going from pending to finalized)
+     - When new transactions are added to a grouping, and when the amount you've spent for group exceeds your budget's amount
+   - An overview "accounts" page for quickly viewing all the balances in all your linked accounts
