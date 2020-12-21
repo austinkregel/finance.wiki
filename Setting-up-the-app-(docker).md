@@ -3,15 +3,33 @@
 # Building our Docker containers
 Type `docker-compose build` while in the finance directory, press enter, and wait for the command to finish. (It will take some time... 10+ minutes)
 
-# Compiling our assets
-Every installation needs to compile the JavaScript assets on their own due to needing your own Plaid keys.
-
-In your "git bash" window, and in your "finance" directory run the following commands.
-
+# Install dependencies
 ```
- docker run -it -v "`pwd`:/app" -w /app node yarn
- docker run -it -v "`pwd`:/app" -w /app node yarn run dev
+docker exec -it finance-php composer install
+docker run -it -v "`pwd`:/app" -w /app node yarn
+```
+
+# Configure environment
+```
+cp .env.example .env
+```
+# Edit .env file to your needs
+
+# Create storage link +  generate key
+```
+docker exec -it finance-php php artisan storage:link
+docker exec -it finance-php php artisan key:generate
+```
+
+# Run database installation
+```
+docker exec -it finance-php  php artisan migrate
+```
+
+# Run css/js compilation
+```
+docker run -it -v "`pwd`:/app" -w /app node yarn run prod
 ```
 
 # Starting the finance app
-Once it completes run `docker-compose up -d`, press enter, then go to [http://localhost](http://localhost). The website should load and display a login page.
+Once it completes run `docker-compose up -d`, press enter, then go to [http://localhost](http://localhost) or the IP of the computer this is hosted on. The website should load and display a login page.
