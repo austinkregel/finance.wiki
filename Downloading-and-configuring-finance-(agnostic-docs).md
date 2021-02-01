@@ -13,10 +13,10 @@ In your `finance` folder, you'll find a file called `.env.example` copy that fil
 
 Your `APP_NAME` will reflect what will be displayed in the top left of the website.
 
-Your `DB_*` variables are related to the database that will be used to power account storage. (These are passed directly to Laravel, so [please refer to to their documentation for what's "vald"](https://laravel.com/docs/7.x/database#introduction).
+Your `DB_*` variables are related to the database that will be used to power account storage. (These are passed directly to Laravel, so [please refer to to their documentation for what's "valid"](https://laravel.com/docs/7.x/database#introduction).
 
-Your `REDIS_*` variables are related to the Redis service which is used for background job processing. (These are passed directly to Laravel, so [please refer to to their documentation for what's "vald"](https://laravel.com/docs/7.x/redis#configuration).
+Your `REDIS_*` variables are related to the Redis service which is used for background job processing. (These are passed directly to Laravel, so [please refer to to their documentation for what's "valid"](https://laravel.com/docs/7.x/redis#configuration).
 
-Your `MAIL_*` variables are related to how this app sends emails to you. By default we just log your mail to you logs.(These are passed directly to Laravel, so [please refer to to their documentation for what's "vald"](https://laravel.com/docs/7.x/mail#introduction).
+Your `MAIL_*` variables are related to how this app sends emails to you. By default we just log your mail to you logs.(These are passed directly to Laravel, so [please refer to to their documentation for what's "valid"](https://laravel.com/docs/7.x/mail#introduction).
 
 The `PLAID_*` variables are what we need from the [Plaid Dashboard](https://dashboard.plaid.com/overview/development). Copy the client id to `PLAID_CLIENT_ID`, your public key to `PLAID_PUBLIC_KEY`, and your "Development" secret to `PLAID_SECRET`.
